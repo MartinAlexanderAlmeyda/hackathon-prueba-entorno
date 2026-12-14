@@ -1,0 +1,34 @@
+# ==========================================
+# macOS
+# ==========================================
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+__MACOSX/
+
+# ==========================================
+# Windows
+# ==========================================
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Compilados, logs y artefactos Java / Maven
+# ==========================================
+target/
+*.class
+*.log
+
+# ==========================================
+# IDEs (VS Code, IntelliJ, NetBeans, Eclipse)
+# ==========================================
+.vscode/
+.idea/
+*.iml
+nbproject/
+.settings/
+.classpath
+.project
